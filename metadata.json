@@ -1,0 +1,6 @@
+{
+  "name": "Autoservis Miki — Srebrenik",
+  "description": "Profesionalna automehaničarska radnja i dijagnostika u Srebreniku. Online zakazivanje termina, pregled usluga i admin panel za upravljanje servisom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
